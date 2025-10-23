@@ -1,0 +1,2 @@
+variable = "bonjour"
+print(variable)
